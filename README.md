@@ -1,6 +1,6 @@
-# MCP Server - Technical Specification
+# MCP Server
 
-PHP 8.4 MCP (Model Context Protocol) server. Docker image. Mount your `src/` directory, expose as MCP tools.
+An environment to build mcp tools with your agent.
 
 ## Quick Start
 
