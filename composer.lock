@@ -182,16 +182,16 @@
         },
         {
             "name": "laudis/neo4j-php-client",
-            "version": "3.4.2",
+            "version": "3.4.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/neo4j-php/neo4j-php-client.git",
-                "reference": "1084918914cbb90d5ad0a2cd3c4fe17f8b0c64b5"
+                "reference": "f97858445e322b37424c52b3636069ec20c2df16"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/neo4j-php/neo4j-php-client/zipball/1084918914cbb90d5ad0a2cd3c4fe17f8b0c64b5",
-                "reference": "1084918914cbb90d5ad0a2cd3c4fe17f8b0c64b5",
+                "url": "https://api.github.com/repos/neo4j-php/neo4j-php-client/zipball/f97858445e322b37424c52b3636069ec20c2df16",
+                "reference": "f97858445e322b37424c52b3636069ec20c2df16",
                 "shasum": ""
             },
             "require": {
@@ -264,9 +264,9 @@
             ],
             "support": {
                 "issues": "https://github.com/neo4j-php/neo4j-php-client/issues",
-                "source": "https://github.com/neo4j-php/neo4j-php-client/tree/3.4.2"
+                "source": "https://github.com/neo4j-php/neo4j-php-client/tree/3.4.3"
             },
-            "time": "2025-12-17T10:13:20+00:00"
+            "time": "2026-03-20T09:53:10+00:00"
         },
         {
             "name": "laudis/typed-enum",
@@ -1798,16 +1798,16 @@
         },
         {
             "name": "stefanak-michal/bolt",
-            "version": "v7.3.2",
+            "version": "v7.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/stefanak-michal/php-bolt-driver.git",
-                "reference": "5987bb327411a4966552299c06531b82212a1b56"
+                "reference": "17eb21312bad0a1d006d5e428acc01bdf4b6ed65"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/stefanak-michal/php-bolt-driver/zipball/5987bb327411a4966552299c06531b82212a1b56",
-                "reference": "5987bb327411a4966552299c06531b82212a1b56",
+                "url": "https://api.github.com/repos/stefanak-michal/php-bolt-driver/zipball/17eb21312bad0a1d006d5e428acc01bdf4b6ed65",
+                "reference": "17eb21312bad0a1d006d5e428acc01bdf4b6ed65",
                 "shasum": ""
             },
             "require": {
@@ -1821,9 +1821,7 @@
             },
             "suggest": {
                 "ext-openssl": "Needed when using StreamSocket connection class with SSL",
-                "ext-sockets": "Needed when using Socket connection class",
-                "laudis/neo4j-php-client": "Neo4j-PHP-Client is the most advanced PHP Client for Neo4j",
-                "stefanak-michal/neo4j-bolt-wrapper": "Wrapper for Neo4j PHP Bolt library to simplify usage."
+                "ext-sockets": "Needed when using Socket connection class"
             },
             "type": "library",
             "autoload": {
@@ -1848,7 +1846,11 @@
                 "Socket",
                 "bolt",
                 "database",
-                "neo4j"
+                "driver",
+                "graph",
+                "memgraph",
+                "neo4j",
+                "tcp"
             ],
             "support": {
                 "docs": "https://www.neo4j.com/docs/bolt/current/",
@@ -1861,7 +1863,7 @@
                     "type": "ko-fi"
                 }
             ],
-            "time": "2025-12-16T23:46:46+00:00"
+            "time": "2026-03-16T11:23:29+00:00"
         },
         {
             "name": "symfony/finder",
@@ -3339,5 +3341,5 @@
         "ext-curl": "*"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }
